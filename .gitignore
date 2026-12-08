@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Secrets and env files (never commit; repo is public)
+.env*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
